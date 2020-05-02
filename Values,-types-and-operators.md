@@ -1,10 +1,10 @@
 
-**Arithmetic**  
-Operators: + * - /  
-Remainder operation: % (modulo)  
-Haakjes gaan voor.
+# Values  
+Een moderne computer heeft zo'n 30 miljard _bits_ in zijn werkende geheugen. Om te kunnen werken met zoveel _bits_ zonder het overzicht kwijt te raken moeten we deze scheiden in chunks. Deze chunks noem je ook wel _values_ en representeren stukjes informatie. _Values_ kunnen stukjes tekst, nummers of functions etc. zijn.   
 
-**Boolean values:**
+
+## Numbers
+Values van het nummer type zijn nummers zoals `13`    Fractional numbers worden geschreven met een `.` zoals `13.1`.   Voor hele grote of kleine getallen kun je scientific notation gebruiken door een `e` voor exponent toe te voegen. `2.998e8` = `299,800,000`
 True or false
 
 **Binary operators**
