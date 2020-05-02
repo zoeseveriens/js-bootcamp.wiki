@@ -1,6 +1,3 @@
-Welcome to the js-bootcamp wiki!
-
-# Values, types and operators
 
 **Arithmetic**  
 Operators: + * - /  
